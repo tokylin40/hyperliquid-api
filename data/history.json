@@ -1,17 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-18T21:55:38.960Z",
-    "totals": {
-      "trackedWallets": 0,
-      "activeWallets": 0,
-      "longExposure": 0,
-      "shortExposure": 0,
-      "netExposure": 0,
-      "longDelta": 0,
-      "shortDelta": 0
-    }
-  },
-  {
     "generatedAt": "2026-12-18T23:46:30.572Z",
     "totals": {
       "trackedWallets": 0,
@@ -1141,6 +1129,18 @@
   },
   {
     "generatedAt": "2027-01-01T10:38:30.850Z",
+    "totals": {
+      "trackedWallets": 0,
+      "activeWallets": 0,
+      "longExposure": 0,
+      "shortExposure": 0,
+      "netExposure": 0,
+      "longDelta": 0,
+      "shortDelta": 0
+    }
+  },
+  {
+    "generatedAt": "2027-01-01T18:38:25.725Z",
     "totals": {
       "trackedWallets": 0,
       "activeWallets": 0,
